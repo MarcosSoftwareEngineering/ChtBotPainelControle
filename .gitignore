@@ -1,0 +1,7 @@
+node_modules/
+.vs/
+.vscode/
+sessao_whatsapp/
+database*
+skay_painel/build/
+skay_painel/.dart_tool/
